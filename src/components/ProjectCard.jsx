@@ -1,0 +1,4 @@
+import { useState } from 'react';
+import { Card, CardContent, Chip, Collapse, Button, Stack, Typography } from '@mui/material';
+import ExpandMoreRounded from '@mui/icons-material/ExpandMoreRounded';
+export default function ProjectCard({project}){const [expanded,setExpanded]=useState(false);return <Card className="content-card project-card"><CardContent><span className="card-index">{project.number}</span><Typography variant="h2">{project.title}</Typography><Typography color="text.secondary">{project.description}</Typography><Stack direction="row" flexWrap="wrap" gap={.8} className="chips">{project.tech.map(x=><Chip key={x} size="small" label={x}/>)}</Stack><Button endIcon={<ExpandMoreRounded className={expanded?'rotated':''}/>} onClick={()=>setExpanded(!expanded)}>{expanded?'Show less':'Project details'}</Button><Collapse in={expanded}><ul className="detail-list">{project.highlights.map(x=><li key={x}>{x}</li>)}</ul></Collapse></CardContent></Card>}

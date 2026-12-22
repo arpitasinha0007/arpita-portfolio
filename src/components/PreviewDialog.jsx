@@ -1,0 +1,3 @@
+import { Dialog, DialogTitle, DialogContent, IconButton } from '@mui/material';
+import CloseRounded from '@mui/icons-material/CloseRounded';
+export default function PreviewDialog({item,onClose}){return <Dialog open={Boolean(item)} onClose={onClose} maxWidth="lg" fullWidth aria-labelledby="preview-title"><DialogTitle id="preview-title">{item?.title}<IconButton onClick={onClose} aria-label="Close preview" sx={{position:'absolute',right:12,top:10}}><CloseRounded/></IconButton></DialogTitle><DialogContent className="preview-content">{item&&<img src={item.image} alt={item.title}/>}</DialogContent></Dialog>}

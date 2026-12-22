@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AS monogram">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15112c" />
+      <stop offset="1" stop-color="#10243b" />
+    </linearGradient>
+    <linearGradient id="letters" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c4b5fd" />
+      <stop offset="1" stop-color="#67e8f9" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="17" fill="url(#bg)" />
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="16.25" fill="none" stroke="#a78bfa" stroke-opacity=".42" stroke-width="1.5" />
+  <text x="32" y="42" text-anchor="middle" fill="url(#letters)" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700" letter-spacing="-2">AS</text>
+</svg>

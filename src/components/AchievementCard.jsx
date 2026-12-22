@@ -1,0 +1,2 @@
+import { Button, Card, CardContent, CardMedia, Chip, Typography } from '@mui/material';
+export default function AchievementCard({item,onPreview}){return <Card className="content-card visual-card"><CardMedia component="img" image={item.image} alt={item.alt} loading="lazy"/><CardContent><Chip label={item.badge} size="small"/><Typography variant="h2">{item.title}</Typography><Typography color="text.secondary">{item.description}</Typography><Button onClick={()=>onPreview(item.image,item.title)}>View image</Button></CardContent></Card>}

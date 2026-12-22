@@ -1,0 +1,2 @@
+import { Button, Card, CardContent, CardMedia, Chip, Typography } from '@mui/material';
+export default function CertificateCard({item,onPreview}){return <Card className="content-card visual-card"><CardMedia component="img" image={item.image} alt={`${item.title} certificate`} loading="lazy"/><CardContent><Chip label={`${item.issuer} · ${item.year}`} size="small"/><Typography variant="h2">{item.title}</Typography><Button onClick={()=>onPreview(item.image,item.title)}>View certificate</Button></CardContent></Card>}
